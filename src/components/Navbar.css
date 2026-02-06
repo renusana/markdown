@@ -1,0 +1,44 @@
+/* Brand logo */
+.brand-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.custom-navbar {
+    background-color: #1e293b;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Nav link underline on active */
+.nav-link {
+    position: relative;
+    color: #fff !important;
+    font-weight: 500;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 2px;
+    background-color: #0dcaf0;
+    /* bootstrap info color */
+    transition: width 0.3s ease;
+}
+
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Icon links */
+.icon-link {
+    font-size: 1.3rem !important;
+}
+
+.icon-link:hover {
+    color: #0dcaf0 !important;
+}
